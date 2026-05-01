@@ -34,7 +34,7 @@ This extension is not yet on npm, so install it from source.
 ### 1. Build
 
 ```bash
-git clone https://github.com/<your-username>/airdcpp-pushover.git
+git clone https://github.com/cdeschenes/airdcpp-pushover.git
 cd airdcpp-pushover
 npm install
 npm run build
