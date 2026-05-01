@@ -1,0 +1,36 @@
+{
+  "name": "airdcpp-pushover",
+  "version": "0.1.0",
+  "description": "Sends Pushover notifications for AirDC++ events (PMs, mentions, bundles, hub state, system errors)",
+  "license": "MIT",
+  "private": true,
+  "author": {
+    "name": "cdeschenes"
+  },
+  "keywords": [
+    "airdcpp",
+    "airdcpp-extensions"
+  ],
+  "scripts": {
+    "build": "rimraf dist && vite build",
+    "start": "node dist/main.cjs"
+  },
+  "main": "dist/main.cjs",
+  "type": "module",
+  "airdcpp": {
+    "apiVersion": 1,
+    "minApiFeatureLevel": 4
+  },
+  "dependencies": {
+    "airdcpp-apisocket": "3.0.0-beta.14",
+    "airdcpp-extension": "2.0.0-beta.2",
+    "airdcpp-extension-settings": "^1.2.2",
+    "source-map-support": "^0.5.21"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}

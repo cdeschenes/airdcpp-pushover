@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local env (no secrets are needed at build time, but be safe)
+.env
+.env.*
